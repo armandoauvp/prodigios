@@ -24,7 +24,7 @@ export const privacy: LegalDoc = {
   slug: "privacidade",
   kicker: "AUVP Carreiras · Desafio de Potencial",
   title: "Aviso de Privacidade",
-  version: "Versão 1.0 · 28 de setembro de 2026",
+  version: "Versão 1.1 · 16 de dezembro de 2026",
   lead: [
     "Este Aviso explica, de forma simples, como a AUVP usa os seus dados pessoais quando você se inscreve no AUVP Carreiras e participa do Desafio de Potencial. Ele complementa os Termos de Participação e Ciência.",
     "Se você tem entre 14 e 17 anos, este texto foi escrito para você. Se algo não ficar claro, fale com a gente pelo e-mail dpo@auvp.com.br.",
@@ -33,7 +33,7 @@ export const privacy: LegalDoc = {
     {
       h: "1. Quem é o responsável pelos seus dados",
       p: [
-        "A controladora dos dados tratados nesta etapa é a HOLDING SUPERNOVA LTDA. (\"AUVP\" ou \"SUPERNOVA\"), empresa do grupo AUVP, inscrita no CNPJ sob o nº 51.197.828/0001-12.",
+        "A controladora dos dados tratados nesta etapa é a HOLDING AUVP LTDA. (\"AUVP\"), empresa do grupo AUVP, inscrita no CNPJ sob o nº 51.197.828/0001-12.",
         "O canal do Encarregado pelo Tratamento de Dados Pessoais (DPO) é o e-mail dpo@auvp.com.br.",
       ],
     },

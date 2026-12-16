@@ -166,7 +166,7 @@ ${rows}
       <p style="margin:0 0 10px;">${reason} Este é um e-mail sobre a sua participação: não enviamos ofertas nem publicidade para este endereço.</p>
       <p style="margin:0 0 10px;">Quer ver, corrigir ou apagar seus dados, desistir ou pedir a revisão de uma decisão? Escreva para ${dpoLink(C.paper60)}.</p>
       <p style="margin:0 0 18px;">${link(LINKS.privacy, "Aviso de Privacidade", C.paper60)} &nbsp;·&nbsp; ${link(LINKS.terms, "Termos de Participação", C.paper60)}</p>
-      <p style="margin:0;color:${C.paper45};">HOLDING SUPERNOVA LTDA (grupo AUVP) · CNPJ 51.197.828/0001-12</p>
+      <p style="margin:0;color:${C.paper45};">HOLDING AUVP LTDA (grupo AUVP) · CNPJ 51.197.828/0001-12</p>
     </td></tr>
   </table>
   <!--[if mso]></td></tr></table><![endif]-->
@@ -185,7 +185,7 @@ ${rows}
     `Seus dados e direitos: ${LINKS.dpo}`,
     `Aviso de Privacidade: ${LINKS.privacy}`,
     `Termos de Participação: ${LINKS.terms}`,
-    "HOLDING SUPERNOVA LTDA (grupo AUVP) · CNPJ 51.197.828/0001-12",
+    "HOLDING AUVP LTDA (grupo AUVP) · CNPJ 51.197.828/0001-12",
     "",
   ].join("\n");
 
