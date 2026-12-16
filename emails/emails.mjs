@@ -192,7 +192,7 @@ export const emails = [
     body: (b, { link, LINKS }) => [
       b.kicker("Autorização do responsável"),
       b.title("Olá, {{nome_responsavel}}."),
-      b.p("{{nome_participante}} participou do Desafio de Potencial, uma atividade voluntária e gratuita do AUVP Carreiras, programa da HOLDING SUPERNOVA LTDA (grupo AUVP) para conhecer e desenvolver jovens de 14 a 21 anos."),
+      b.p("{{nome_participante}} participou do Desafio de Potencial, uma atividade voluntária e gratuita do AUVP Carreiras, programa da HOLDING AUVP LTDA (grupo AUVP) para conhecer e desenvolver jovens de 14 a 21 anos."),
       b.p("Depois da análise da nossa equipe, {{nome_participante}} recebeu um convite para a próxima etapa. Como é menor de 18 anos, a participação depende da sua ciência e autorização."),
       b.box([
         ["Etapa", "{{etapa}}"],

@@ -22,7 +22,7 @@ Blocos disponíveis: `check`, `kicker`, `title`, `p`, `box` (tabela de detalhes)
 
 ## Regras de conteúdo
 
-- **Sem oferta nem publicidade** (Termos, item 9). O rodapé de todos diz isso e traz o canal `dpo@auvp.com.br`, os links do Aviso de Privacidade e dos Termos, e a controladora (HOLDING SUPERNOVA LTDA, CNPJ 51.197.828/0001-12).
+- **Sem oferta nem publicidade** (Termos, item 9). O rodapé de todos diz isso e traz o canal `dpo@auvp.com.br`, os links do Aviso de Privacidade e dos Termos, e a controladora (HOLDING AUVP LTDA, CNPJ 51.197.828/0001-12).
 - Linguagem simples, pensada para quem tem 14 a 17 anos, e neutra em gênero ("recebeu um convite", não "foi convidado/a").
 - Todo convite reforça que **não é contratação e não garante vaga**. Resultados reforçam a **revisão humana**.
 - Acessibilidade: sempre "não é necessário enviar laudo, diagnóstico ou CID".

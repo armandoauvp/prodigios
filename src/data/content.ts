@@ -11,7 +11,7 @@ export const site = {
   /** páginas legais geradas no próprio build, com URL limpa (ver vite.config.ts) */
   privacyUrl: `${import.meta.env.BASE_URL}privacidade`,
   termsUrl: `${import.meta.env.BASE_URL}termos`,
-  controller: "HOLDING SUPERNOVA LTDA",
+  controller: "HOLDING AUVP LTDA",
   cnpj: "51.197.828/0001-12",
   dpoEmail: "dpo@auvp.com.br",
 } as const;
@@ -191,14 +191,14 @@ export const cta = {
  * junto com a inscrição para provar a qual texto a pessoa deu ciência.
  */
 export const privacyNotice = {
-  version: "1.0",
+  version: "1.1",
   termsVersion: "1.0 (15/09/2026)",
   intro:
     "O Desafio de Potencial AUVP é uma atividade voluntária e gratuita, criada para conhecer diferentes formas de raciocínio, aprendizagem e resolução de problemas. Suas respostas e seu resultado poderão ser usados pela AUVP para identificar participantes que poderão ser convidados para as próximas etapas do Programa AUVP Carreiras ou para processos seletivos da AUVP. Fazer o Desafio não garante convite, vaga ou contratação.",
   age: "Este Desafio é destinado a pessoas com 14 anos completos ou mais.",
   heading: "Como usamos seus dados",
   items: [
-    { label: "Quem é o responsável", text: "HOLDING SUPERNOVA LTDA (grupo AUVP), CNPJ 51.197.828/0001-12." },
+    { label: "Quem é o responsável", text: "HOLDING AUVP LTDA (grupo AUVP), CNPJ 51.197.828/0001-12." },
     { label: "O que pedimos", text: "nome, data de nascimento, escola ou instituição de ensino, ano/série ou curso, e-mail e telefone, além das suas respostas ao Desafio. Não pedimos CPF, documentos, endereço, renda ou dados dos seus pais nesta etapa." },
     { label: "Para que usamos", text: "organizar a atividade, corrigir suas respostas, calcular sua pontuação e identificar participantes que poderão ser convidados para as próximas etapas." },
     { label: "Como avaliamos", text: "algumas questões são corrigidas automaticamente, mas a decisão sobre quem será convidado sempre passa por uma pessoa da nossa equipe." },
